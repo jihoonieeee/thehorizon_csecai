@@ -1,18 +1,18 @@
 {
   "atlas": {
-    "version": "ATLAS-2026.10",
-    "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.10.yaml"
+    "version": "ATLAS-2026.11",
+    "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-2026.11.yaml"
   },
   "attack": {
-    "version": "enterprise-attack-20.0",
-    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.0.json"
+    "version": "enterprise-attack-20.1",
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack-20.1.json"
   },
   "attack_mobile": {
-    "version": "mobile-attack-20.0",
-    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.0.json"
+    "version": "mobile-attack-20.1",
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/mobile-attack/mobile-attack-20.1.json"
   },
   "attack_ics": {
-    "version": "ics-attack-20.0",
-    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.0.json"
+    "version": "ics-attack-20.1",
+    "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/ics-attack/ics-attack-20.1.json"
   }
 }
