@@ -1,6 +1,6 @@
 {
   "atlas": {
-    "version": "ATLAS-2026.11",
+    "version": "ATLAS-2026.12",
     "techniques": {
       "AML.T0000": {"name":"Search Open Technical Databases"},
       "AML.T0000.000": {"name":"Journals and Conference Proceedings"},
@@ -80,11 +80,11 @@
       "AML.T0041": {"name":"Physical Environment Access"},
       "AML.T0042": {"name":"Verify Attack"},
       "AML.T0043": {"name":"Craft Adversarial Data"},
-      "AML.T0043.000": {"name":"White-Box Optimization"},
-      "AML.T0043.001": {"name":"Black-Box Optimization"},
-      "AML.T0043.002": {"name":"Black-Box Transfer"},
-      "AML.T0043.003": {"name":"Manual Modification"},
-      "AML.T0043.004": {"name":"Insert Backdoor Trigger"},
+      "AML.T0043.000": {"name":"Gradient-Based Optimization"},
+      "AML.T0043.001": {"name":"Query-Based Optimization"},
+      "AML.T0043.002": {"name":"Transfer-Based Crafting"},
+      "AML.T0043.003": {"name":"Heuristic-Based Modification"},
+      "AML.T0043.004": {"name":"Craft Backdoor-Trigger Inputs"},
       "AML.T0044": {"name":"Full AI Model Access"},
       "AML.T0046": {"name":"Spamming AI System with Chaff Data"},
       "AML.T0047": {"name":"AI-Enabled Product or Service"},
@@ -99,12 +99,13 @@
       "AML.T0051": {"name":"LLM Prompt Injection"},
       "AML.T0051.000": {"name":"Direct"},
       "AML.T0051.001": {"name":"Indirect"},
-      "AML.T0051.002": {"name":"Triggered"},
       "AML.T0052": {"name":"Phishing"},
       "AML.T0052.000": {"name":"Spearphishing via Social Engineering LLM"},
       "AML.T0052.001": {"name":"Deepfake-Assisted Phishing"},
       "AML.T0053": {"name":"AI Agent Tool Invocation"},
       "AML.T0054": {"name":"LLM Jailbreak"},
+      "AML.T0054.000": {"name":"Prompting"},
+      "AML.T0054.001": {"name":"Model Modification"},
       "AML.T0055": {"name":"Unsecured Credentials"},
       "AML.T0059": {"name":"Erode Dataset Integrity"},
       "AML.T0060": {"name":"Publish Hallucinated Entities"},
@@ -117,7 +118,7 @@
       "AML.T0067": {"name":"LLM Response Components Manipulation"},
       "AML.T0067.000": {"name":"Source Attribution"},
       "AML.T0067.001": {"name":"Links"},
-      "AML.T0067.002": {"name":"Action Summaries"},
+      "AML.T0067.002": {"name":"Action Reporting"},
       "AML.T0067.003": {"name":"Recommended Actions"},
       "AML.T0068": {"name":"LLM Prompt Obfuscation"},
       "AML.T0069": {"name":"Discover LLM System Information"},
@@ -173,7 +174,7 @@
       "AML.T0103": {"name":"Deploy AI Agent"},
       "AML.T0105": {"name":"Escape to Host"},
       "AML.T0106": {"name":"Exploitation for Credential Access"},
-      "AML.T0107": {"name":"Exploitation for Defense Evasion"},
+      "AML.T0107": {"name":"Exploitation for Stealth"},
       "AML.T0108": {"name":"AI Agent"},
       "AML.T0109": {"name":"AI Supply Chain Rug Pull"},
       "AML.T0110": {"name":"AI Agent Tool Poisoning"},
@@ -236,11 +237,15 @@
       "AML.T0150": {"name":"Analyze AI Side Channels"},
       "AML.T0151": {"name":"Induce Hardware Faults"},
       "AML.T0152": {"name":"Activate Hardware Trojan"},
-      "AML.T0153": {"name":"Collect Data from Accelerator Memory"}
+      "AML.T0153": {"name":"Collect Data from Accelerator Memory"},
+      "AML.T0154": {"name":"Tamper with AI Agent Monitoring"},
+      "AML.T0155": {"name":"Exploitation for Defense Impairment"},
+      "AML.T0156": {"name":"AI-Driven UI Automation"},
+      "AML.T0157": {"name":"AI Agent Activation"}
     }
   },
   "attack": {
-    "version": "enterprise-attack-20.1",
+    "version": "enterprise-attack-20.2",
     "techniques": {
       "T1001": {"name":"Data Obfuscation"},
       "T1001.001": {"name":"Junk Data"},
@@ -1112,7 +1117,7 @@
     }
   },
   "attack_mobile": {
-    "version": "mobile-attack-20.1",
+    "version": "mobile-attack-20.2",
     "techniques": {
       "T1398": {"name":"Boot or Logon Initialization Scripts"},
       "T1399": {"name":"Modify Trusted Execution Environment","deprecated":true},
@@ -1293,7 +1298,7 @@
     }
   },
   "attack_ics": {
-    "version": "ics-attack-20.1",
+    "version": "ics-attack-20.2",
     "techniques": {
       "T0800": {"name":"Activate Firmware Update Mode"},
       "T0801": {"name":"Monitor Process State"},
